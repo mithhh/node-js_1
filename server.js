@@ -6,6 +6,9 @@ const app = express();
 require("dotenv").config()
  
 let db =process.env.db_u
+let port = process.env.port ||3000
+
+
 
 app.use(express.json());
 
@@ -33,6 +36,6 @@ app.use('/delete', deletee);
 
 // "file uploaded"
 
-app.listen(3000, () => {
+app.listen(port, () => {
     console.log('Server running on port 3000');
 });
