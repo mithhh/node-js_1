@@ -3,11 +3,17 @@ const mongoose = require('mongoose');
 const express = require('express');
 
 const app = express();
+require("dotenv").config()
+ 
+let db =process.env.db_u
 
 app.use(express.json());
 
+//    let db= 'mongodb+srv://mithilbhatia35_db_user:mithilmongo@cluster0.xiprnjv.mongodb.net/'
 
-mongoose.connect('mongodb://127.0.0.1:27017/ecommerce')
+
+mongoose.connect(db)
+ 
     .then(() => console.log('Connected to MongoDB!'))
     .catch((err) => console.log('MongoDB Error:', err));
 
@@ -25,7 +31,7 @@ app.use('/delete', deletee);
 
 //  yaa babau 
 
-"file uploaded"
+// "file uploaded"
 
 app.listen(3000, () => {
     console.log('Server running on port 3000');
