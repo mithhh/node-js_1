@@ -9,7 +9,7 @@ let db =process.env.db_u
 
 app.use(express.json());
 
-//    let db= 'mongodb+srv://mithilbhatia35_db_user:mithilmongo@cluster0.xiprnjv.mongodb.net/'
+
 
 
 mongoose.connect(db)
