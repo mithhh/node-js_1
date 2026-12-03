@@ -25,6 +25,8 @@ app.use('/delete', deletee);
 
 //  yaa babau 
 
+"file uploaded"
+
 app.listen(3000, () => {
     console.log('Server running on port 3000');
 });
